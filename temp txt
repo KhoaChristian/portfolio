@@ -1,0 +1,58 @@
+const CREDENTIALS = [
+  {
+    id: "aws-ai-practitioner",
+    title: "AWS Artificial Intelligence Practitioner Learning Plan",
+    issuer: "AWS Training & Certification",
+    date: "July 2026",
+    file: "certificates/aws-ai-learning-plan.pdf",
+    type: "pdf"
+  },
+  {
+    id: "cal-poly-ai",
+    title: "Cal Poly SLO AI Summer Camp",
+    issuer: "Cal Poly DxHub",
+    date: "Summer 2026",
+    file: "certificates/cal-poly-ai-camp-2026.pdf",
+    type: "pdf"
+  },
+  {
+    id: "braven-leadership",
+    title: "Braven Leadership & Career Accelerator",
+    issuer: "San José State University & Braven",
+    date: "Summer 2026",
+    file: "certificates/braven-leadership-accelerator-2026.pdf",
+    type: "pdf"
+  },
+  {
+    id: "momntum-ai",
+    title: "MomntumAI Human Builder Badge",
+    issuer: "MomntumAI Studio · SpartHills Hacks",
+    date: "October 2026",
+    file: "certificates/momntum-ai-human-builder-badge.png",
+    type: "image"
+  },
+  {
+    id: "dasg-scholarship",
+    title: "DASG General Scholarship",
+    issuer: "De Anza Student Government",
+    date: "June 2026",
+    file: "certificates/dasg-general-scholarship-2026.pdf",
+    type: "pdf"
+  },
+  {
+    id: "de-anza-leadership",
+    title: "Certificate of Contribution & Leadership",
+    issuer: "De Anza College ICC",
+    date: "2025–2026",
+    file: "certificates/de-anza-leadership-contribution.pdf",
+    type: "pdf"
+  },
+  {
+    id: "de-anza-tutor",
+    title: "MESA Math Tutor Certificate of Recognition",
+    issuer: "De Anza College MESA Program",
+    date: "2025–2026",
+    file: "certificates/de-anza-mesa-math-tutor.pdf",
+    type: "pdf"
+  }
+];
